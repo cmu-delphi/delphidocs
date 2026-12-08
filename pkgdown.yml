@@ -4,7 +4,7 @@ pkgdown_sha: ~
 articles:
   articles/delphidocs: delphidocs.html
   Development: Development.html
-last_built: 2026-11-23T15:15Z
+last_built: 2026-12-08T20:17Z
 urls:
   reference: https://cmu-delphi.github.io/delphidocs/reference
   article: https://cmu-delphi.github.io/delphidocs/articles
